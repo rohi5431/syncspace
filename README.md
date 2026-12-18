@@ -1,4 +1,4 @@
-# SyncSpace – Distributed Real-Time Collaboration Platform
+# SyncSpace — Distributed Real-Time Collaboration Platform
 
 <p align="center">
   <strong>One Workspace. One Team. Real-Time Collaboration.</strong>
@@ -10,37 +10,38 @@
 
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 
-- [Overview](#-overview)
-- [Problem Statement](#-problem-statement)
-- [Our Solution](#-our-solution)
-- [Project Objectives](#-project-objectives)
-- [Multi-Tenant Organization Isolation](#-multi-tenant-organization-isolation)
-- [Core Features](#-core-features)
-- [System Architecture](#-system-architecture)
-- [Technology Stack](#-technology-stack)
-- [Real-Time Collaboration](#-real-time-collaboration)
-- [System Design and Distributed Systems](#-system-design-and-distributed-systems)
-- [Database Design](#-database-design)
-- [Project Structure](#-project-structure)
-- [API Design](#-api-design)
-- [Authentication and Security](#-authentication-and-security)
-- [Background Job Processing](#-background-job-processing)
-- [Scalability and Reliability](#-scalability-and-reliability)
-- [Performance and Responsiveness](#-performance-and-responsiveness)
-- [CI/CD Pipeline](#-cicd-pipeline)
-- [Getting Started](#-getting-started)
-- [Environment Variables](#-environment-variables)
-- [Testing](#-testing)
-- [Future Enhancements](#-future-enhancements)
-- [Learning Outcomes](#-learning-outcomes)
-- [Contributing](#-contributing)
-- [License](#-license)
+- [Overview](#overview)
+- [Problem Statement](#problem-statement)
+- [Our Solution](#our-solution)
+- [Project Objectives](#project-objectives)
+- [Application Screenshots](#application-screenshots)
+- [Multi-Tenant Organization Isolation](#multi-tenant-organization-isolation)
+- [Core Features](#core-features)
+- [System Architecture](#system-architecture)
+- [Real-Time Collaboration](#real-time-collaboration)
+- [Technology Stack](#technology-stack)
+- [Database Design](#database-design)
+- [Project Structure](#project-structure)
+- [API Design](#api-design)
+- [Authentication and Security](#authentication-and-security)
+- [Background Job Processing](#background-job-processing)
+- [Scalability and Reliability](#scalability-and-reliability)
+- [Performance and Responsiveness](#performance-and-responsiveness)
+- [CI/CD Pipeline](#cicd-pipeline)
+- [Getting Started](#getting-started)
+- [Environment Variables](#environment-variables)
+- [Testing](#testing)
+- [Future Enhancements](#future-enhancements)
+- [Engineering Concepts](#engineering-concepts)
+- [Contributing](#contributing)
+- [License](#license)
+- [Author](#author)
 
 ---
 
-## 🚀 Overview
+## Overview
 
 **SyncSpace** is a distributed, multi-user, real-time collaboration platform designed to simplify how software development teams work together.
 
@@ -52,19 +53,20 @@ Organizations can use the same SyncSpace application while keeping their data is
 
 The platform focuses on building a scalable and reliable collaborative environment using modern distributed systems concepts.
 
-### Vision
+### Project Vision
 
 Build a unified engineering workspace where teams can plan, document, develop, and manage software projects together without switching between multiple applications.
 
 ---
 
-## ❌ Problem Statement
+## Problem Statement
 
-Software development teams frequently face the following challenges:
+Software development teams frequently face several collaboration challenges.
 
 ### 1. Fragmented Collaboration Tools
 
 Teams use different applications for:
+
 - Document creation and editing.
 - Project and task management.
 - Team communication.
@@ -76,6 +78,7 @@ Switching between these tools makes collaboration difficult.
 ### 2. Concurrent Editing Conflicts
 
 When multiple team members edit the same document simultaneously:
+
 - Changes can overwrite each other.
 - Synchronization becomes complicated.
 - Users may see outdated content.
@@ -90,6 +93,7 @@ This makes it difficult to maintain a single source of truth.
 ### 4. Poor Real-Time Visibility
 
 Team members cannot always see:
+
 - Who is currently online.
 - Who is editing a particular document.
 - Which tasks are being worked on.
@@ -105,7 +109,7 @@ As the number of users and workspaces grows, maintaining real-time communication
 
 ---
 
-## 💡 Our Solution
+## Our Solution
 
 SyncSpace addresses these challenges through a unified collaboration platform.
 
@@ -120,11 +124,11 @@ SyncSpace addresses these challenges through a unified collaboration platform.
 | Temporary disconnections | Offline editing and synchronization |
 | Lost document changes | Version history and snapshots |
 | Repetitive operations | Background job processing |
-| Growing user traffic | Horizontally scalable realtime architecture |
+| Growing user traffic | Horizontally scalable real-time architecture |
 
 ---
 
-## 🎯 Project Objectives
+## Project Objectives
 
 The primary objectives of SyncSpace are:
 
@@ -136,27 +140,93 @@ The primary objectives of SyncSpace are:
 6. Provide live user presence and activity tracking.
 7. Support document version history and restoration.
 8. Implement reliable background processing.
-9. Design a scalable architecture supporting multiple realtime server instances.
+9. Design a scalable architecture supporting multiple real-time server instances.
 10. Automate testing and integration through CI/CD.
 
+---
+
+## Application Screenshots
+
+The following screenshots demonstrate the SyncSpace application interface and its collaboration capabilities.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Application View 01</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/6d13f0c3-ca2a-40ff-81b5-f0a56de10ed0" width="100%" alt="SyncSpace Application Screenshot 01"/>
+    </td>
+    <td width="50%" align="center">
+      <strong>Application View 02</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/c2f417af-2b82-4e0e-beea-0b28d6e1c105" width="100%" alt="SyncSpace Application Screenshot 02"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Application View 03</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/01a5310d-0282-40ff-b4e5-0919298e8a57" width="100%" alt="SyncSpace Application Screenshot 03"/>
+    </td>
+    <td width="50%" align="center">
+      <strong>Application View 04</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/41eb71f5-323d-4d02-a1aa-e0ade67210a1" width="100%" alt="SyncSpace Application Screenshot 04"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Application View 05</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/5a82a9d2-874d-4e93-b995-fa28dbbd7e7d" width="100%" alt="SyncSpace Application Screenshot 05"/>
+    </td>
+    <td width="50%" align="center">
+      <strong>Application View 06</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/65151b14-d30c-461c-8909-a5b5d8266254" width="100%" alt="SyncSpace Application Screenshot 06"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Application View 07</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/6b74473a-dde3-40a3-a11e-b0106cf3f790" width="100%" alt="SyncSpace Application Screenshot 07"/>
+    </td>
+    <td width="50%" align="center">
+      <strong>Application View 08</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/11258ec0-fa27-4dc5-b124-28abb60b5524" width="100%" alt="SyncSpace Application Screenshot 08"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Application View 09</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/b4a3910a-df6a-43e9-9a3a-90aafdf681cb" width="100%" alt="SyncSpace Application Screenshot 09"/>
+    </td>
+    <td width="50%" align="center">
+      <strong>Application View 10</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/1247cf86-0adb-4c61-84ea-2c1e95a4de73" width="100%" alt="SyncSpace Application Screenshot 10"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Application View 11</strong>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/5355bb0d-5045-4f46-a617-2c4c57a07ac8" width="100%" alt="SyncSpace Application Screenshot 11"/>
+    </td>
+    <td width="50%" align="center">
+      <strong>Application Overview</strong>
+      <br/><br/>
+      Centralized workspace for collaborative engineering workflows.
+    </td>
+  </tr>
+</table>
 
 ---
-<p align="center">
-  <img width="1917" height="982" alt="image" src="https://github.com/user-attachments/assets/6d13f0c3-ca2a-40ff-81b5-f0a56de10ed0" />
-  <img width="1919" height="1023" alt="image" src="https://github.com/user-attachments/assets/c2f417af-2b82-4e0e-beea-0b28d6e1c105" />
-  <img width="1907" height="1017" alt="image" src="https://github.com/user-attachments/assets/01a5310d-0282-40ff-b4e5-0919298e8a57" />
-  <img width="1919" height="1028" alt="image" src="https://github.com/user-attachments/assets/41eb71f5-323d-4d02-a1aa-e0ade67210a1" />
-  <img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/5a82a9d2-874d-4e93-b995-fa28dbbd7e7d" />
-  <img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/65151b14-d30c-461c-8909-a5b5d8266254" />
-  <img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/6b74473a-dde3-40a3-a11e-b0106cf3f790" />
-  <img width="1918" height="1013" alt="image" src="https://github.com/user-attachments/assets/11258ec0-fa27-4dc5-b124-28abb60b5524" />
-  <img width="1919" height="1026" alt="image" src="https://github.com/user-attachments/assets/b4a3910a-df6a-43e9-9a3a-90aafdf681cb" />
-  <img width="1919" height="1026" alt="image" src="https://github.com/user-attachments/assets/1247cf86-0adb-4c61-84ea-2c1e95a4de73" />
-  <img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/5355bb0d-5045-4f46-a617-2c4c57a07ac8" />
 
-</p>
-
-## 🏢 Multi-Tenant Organization Isolation
+## Multi-Tenant Organization Isolation
 
 SyncSpace is designed as a **multi-tenant SaaS platform**. Multiple independent organizations use the same application and shared infrastructure, while each organization's data remains private to that organization.
 
@@ -186,7 +256,9 @@ SyncSpace Platform
 └── Platform Super Admin
 ```
 
-Each organization manages its own members, workspaces, projects, teams, tasks, documents, invitations, and activity records. Organization A must never be able to read or modify Organization B's private resources.
+Each organization manages its own members, workspaces, projects, teams, tasks, documents, invitations, and activity records.
+
+Organization A must never be able to read or modify Organization B's private resources.
 
 ### Roles and Responsibilities
 
@@ -205,7 +277,7 @@ A user may belong to more than one organization. The active organization context
 - Every tenant-owned resource must be associated with an organization.
 - Workspace, project, team, task, document, invitation, notification, and activity queries must be scoped to the authenticated user's authorized organization.
 - Never trust an `organizationId`, `workspaceId`, or `projectId` supplied by the browser without checking the user's membership and permissions.
-- Validate resource ownership and relationships on the backend for every read, create, update, delete, download, and realtime operation.
+- Validate resource ownership and relationships on the backend for every read, create, update, delete, download, and real-time operation.
 - Use database constraints, including composite foreign keys where appropriate, to prevent records from referencing resources belonging to another organization.
 - Consider PostgreSQL Row-Level Security (RLS) as an additional defense-in-depth control where it fits the database access model.
 - Namespace Redis keys, cache entries, BullMQ job payloads, WebSocket rooms, and Yjs document identifiers with tenant context.
@@ -227,7 +299,7 @@ Both organizations may use the same PostgreSQL cluster and application services.
 
 ### Organization-Level Data Model
 
-The relational model should include organization ownership and membership:
+The following is a conceptual tenant-aware relational model.
 
 ```mermaid
 erDiagram
@@ -291,7 +363,7 @@ erDiagram
     }
 ```
 
-This is a conceptual tenant-aware model. Adapt entity names and relationships to the actual Prisma schema and application implementation.
+This model should be adapted to the actual Prisma schema and application implementation.
 
 ### Organization Context in Requests
 
@@ -304,12 +376,11 @@ A typical protected request should follow this sequence:
 5. Execute a tenant-scoped database operation.
 6. Return only resources the user is authorized to access.
 
-Do not use frontend route separation as the security boundary. Admin and member dashboards are user-interface experiences; authorization must be enforced by the backend.
-
+Admin and member dashboards are user-interface experiences; authorization must be enforced by the backend.
 
 ---
 
-## ✨ Core Features
+## Core Features
 
 ### 1. Workspace and Team Management
 
@@ -319,16 +390,18 @@ Do not use frontend route separation as the security boundary. Admin and member 
 - Role-based access control.
 - Workspace-level permissions.
 
-**Supported roles:**
+**Supported workspace roles:**
+
 - Owner
 - Admin
 - Member
 
 ### 2. Real-Time Collaborative Document Editing
 
-A Google Docs-inspired collaborative editor powered by TipTap and Yjs.
+A collaborative editor powered by TipTap and Yjs.
 
-Features:
+**Features:**
+
 - Create and edit documents.
 - Simultaneous editing by multiple users.
 - Live content synchronization.
@@ -342,8 +415,6 @@ Features:
 
 Centralized management of engineering documentation.
 
-Supported document types:
-
 | Document | Purpose |
 |---|---|
 | SRS | Software Requirements Specification |
@@ -355,7 +426,8 @@ Supported document types:
 | Technical Reports | Engineering reports |
 | Markdown Files | Technical documentation |
 
-Additional capabilities:
+**Additional capabilities:**
+
 - Upload and download files.
 - Organize documents into folders.
 - Search and filter documents.
@@ -376,7 +448,8 @@ Additional capabilities:
 
 A centralized task management system.
 
-Features:
+**Features:**
+
 - Create and assign tasks.
 - Set deadlines.
 - Define task priorities.
@@ -432,9 +505,9 @@ Features:
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
-SyncSpace follows a modular architecture consisting of a frontend application, backend API, realtime collaboration server, background workers, and persistent storage systems.
+SyncSpace follows a modular architecture consisting of a frontend application, backend API, real-time collaboration server, background workers, and persistent storage systems.
 
 ### High-Level Architecture
 
@@ -450,7 +523,7 @@ flowchart TB
 
     subgraph Backend
         API[NestJS REST API]
-        AUTH[Authentication & RBAC]
+        AUTH[Authentication and RBAC]
         RT[Realtime WebSocket Server]
         YJS[Yjs CRDT Engine]
         WORKER[Background Workers]
@@ -501,17 +574,17 @@ flowchart TB
 
 The initial implementation follows a **modular monolith approach** with separately deployable realtime and worker processes.
 
-This keeps the architecture manageable while allowing the realtime and background-processing workloads to scale independently.
+This keeps the architecture manageable while allowing realtime and background-processing workloads to scale independently.
 
 ---
 
-## 🔄 Real-Time Collaboration
+## Real-Time Collaboration
 
 One of the most important engineering challenges in SyncSpace is handling simultaneous document editing.
 
 ### Problem: Concurrent Editing
 
-Consider two users editing the same document:
+Consider two users editing the same document.
 
 ```text
 Initial Document:
@@ -583,11 +656,11 @@ sequenceDiagram
 7. Document updates are persisted to durable storage.
 8. Reconnecting clients synchronize their document state.
 
-**Important:** Redis Pub/Sub is used for transient message distribution, not as the durable source of document history. Persistent storage is required for recovery after server restarts.
+**Persistence consideration:** Redis Pub/Sub is used for transient message distribution, not as the durable source of document history. Persistent storage is required for recovery after server restarts.
 
 ---
 
-## 🧰 Technology Stack
+## Technology Stack
 
 ### Frontend
 
@@ -668,11 +741,11 @@ sequenceDiagram
 
 ---
 
-## 🗄️ Database Design
+## Database Design
 
 SyncSpace uses multiple storage technologies, each responsible for a different type of data.
 
-### PostgreSQL – Structured Data
+### 1. PostgreSQL — Structured Data
 
 PostgreSQL stores relational application data.
 
@@ -749,7 +822,7 @@ erDiagram
     }
 ```
 
-### MongoDB GridFS – File Storage
+### 2. MongoDB GridFS — File Storage
 
 MongoDB GridFS is used for storing large uploaded files such as:
 
@@ -763,7 +836,7 @@ GridFS internally stores file metadata and file chunks.
 
 PostgreSQL maintains the application-level document metadata and corresponding GridFS file reference.
 
-### Redis – Fast Data and Messaging
+### 3. Redis — Fast Data and Messaging
 
 Redis is responsible for:
 
@@ -775,9 +848,9 @@ Redis is responsible for:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
-Proposed monorepo structure:
+The following is a proposed monorepo organization for the application.
 
 ```text
 syncspace/
@@ -842,11 +915,11 @@ syncspace/
 
 ---
 
-## 🔌 API Design
+## API Design
 
 The backend exposes REST APIs for workspace management, projects, documents, tasks, authentication, and other application operations.
 
-### Authentication
+### 1. Authentication
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -856,7 +929,7 @@ The backend exposes REST APIs for workspace management, projects, documents, tas
 | POST | `/api/auth/logout` | Logout user |
 | GET | `/api/auth/me` | Get current user |
 
-### Organizations
+### 2. Organizations
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -867,7 +940,7 @@ The backend exposes REST APIs for workspace management, projects, documents, tas
 | GET | `/api/organizations/:id/members` | List organization members |
 | POST | `/api/organizations/:id/invitations` | Invite organization member |
 
-### Workspaces
+### 3. Workspaces
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -879,7 +952,7 @@ The backend exposes REST APIs for workspace management, projects, documents, tas
 | POST | `/api/workspaces/:id/invitations` | Invite member |
 | GET | `/api/workspaces/:id/members` | List members |
 
-### Projects
+### 4. Projects
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -889,7 +962,7 @@ The backend exposes REST APIs for workspace management, projects, documents, tas
 | PATCH | `/api/projects/:id` | Update project |
 | DELETE | `/api/projects/:id` | Delete project |
 
-### Teams
+### 5. Teams
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -899,7 +972,7 @@ The backend exposes REST APIs for workspace management, projects, documents, tas
 | PATCH | `/api/teams/:id` | Update team |
 | DELETE | `/api/teams/:id` | Delete team |
 
-### Tasks
+### 6. Tasks
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -909,7 +982,7 @@ The backend exposes REST APIs for workspace management, projects, documents, tas
 | PATCH | `/api/tasks/:id` | Update task |
 | DELETE | `/api/tasks/:id` | Delete task |
 
-### Documents
+### 7. Documents
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -922,7 +995,7 @@ The backend exposes REST APIs for workspace management, projects, documents, tas
 | GET | `/api/documents/:id/download` | Download attachment |
 | GET | `/api/documents/:id/versions` | Get version history |
 
-### WebSocket Events
+### 8. WebSocket Events
 
 | Event | Description |
 |---|---|
@@ -934,11 +1007,11 @@ The backend exposes REST APIs for workspace management, projects, documents, tas
 | `cursor:update` | Broadcast cursor position |
 | `notification:new` | Deliver notification |
 
-*Note: These endpoints and event names describe the proposed API contract. Actual routes may vary with implementation.*
+These endpoints and event names describe the proposed API contract. Actual routes and events should match the application implementation.
 
 ---
 
-## 🔐 Authentication and Security
+## Authentication and Security
 
 Security is an important part of a multi-tenant collaboration platform.
 
@@ -978,7 +1051,7 @@ Role-based access control:
 
 ---
 
-## ⚙️ Background Job Processing
+## Background Job Processing
 
 SyncSpace uses BullMQ with Redis for asynchronous processing.
 
@@ -988,7 +1061,7 @@ Some operations should not block the main API request.
 
 For example, sending an invitation email should not require the API to wait for the entire email delivery process.
 
-### Workflow
+### Background Processing Workflow
 
 ```mermaid
 flowchart TD
@@ -1012,7 +1085,7 @@ flowchart TD
 - File metadata processing.
 - Cleanup of expired invitations.
 
-### Reliability
+### Reliability Mechanisms
 
 - Retry failed jobs.
 - Exponential backoff.
@@ -1022,7 +1095,7 @@ flowchart TD
 
 ---
 
-## 📈 Scalability and Reliability
+## Scalability and Reliability
 
 SyncSpace is designed with scalability and distributed systems principles in mind.
 
@@ -1071,14 +1144,13 @@ Shared authentication and application state are maintained through appropriate p
 
 Yjs CRDT manages concurrent collaborative document updates, while PostgreSQL transactions maintain consistency for relational business operations.
 
-
 ---
 
-## ⚡ Performance and Responsiveness
+## Performance and Responsiveness
 
 SyncSpace should provide immediate feedback to user interactions while keeping API operations, realtime synchronization, and background processing reliable.
 
-### Immediate Button Feedback
+### 1. Immediate Button Feedback
 
 A button should respond visually as soon as the user clicks it, even when the underlying server operation takes longer.
 
@@ -1090,7 +1162,7 @@ A button should respond visually as soon as the user clicks it, even when the un
 - Avoid full-page reloads for operations that can update local or server state incrementally.
 - Do not add artificial delays or fake success states.
 
-### Frontend Performance
+### 2. Frontend Performance
 
 - Identify unnecessary React renders and optimize component state boundaries.
 - Avoid repeating identical API requests when existing query data can be reused safely.
@@ -1100,7 +1172,7 @@ A button should respond visually as soon as the user clicks it, even when the un
 - Keep expensive computation off the browser's main thread when it materially affects interaction responsiveness.
 - Provide accessible loading, disabled, success, and error states.
 
-### Backend and Database Performance
+### 3. Backend and Database Performance
 
 - Measure API latency before optimizing.
 - Inspect slow endpoints, database query plans, N+1 queries, and repeated reads.
@@ -1111,7 +1183,7 @@ A button should respond visually as soon as the user clicks it, even when the un
 - Cache frequently accessed data only with tenant-aware cache keys and an appropriate invalidation strategy.
 - Move non-interactive work such as email delivery and exports to BullMQ workers.
 
-### Realtime Performance
+### 4. Realtime Performance
 
 - Avoid duplicate WebSocket event listeners and duplicate subscriptions.
 - Authenticate and authorize every realtime connection and document-room join.
@@ -1120,11 +1192,11 @@ A button should respond visually as soon as the user clicks it, even when the un
 - Monitor active connections, message volume, update sizes, and persistence latency.
 - Apply backpressure or limits where needed to protect the realtime service.
 
-### Measurement and Targets
+### 5. Performance Measurement
 
 Use measurements rather than assumptions to identify bottlenecks.
 
-| Measurement | Suggested target or practice |
+| Measurement | Suggested Target or Practice |
 |---|---|
 | Click-to-visual-feedback | Aim for under 100 ms |
 | Lightweight API operations | Aim for under 500 ms where practical; measure p50 and p95 |
@@ -1134,7 +1206,7 @@ Use measurements rather than assumptions to identify bottlenecks.
 
 These are engineering targets, not guaranteed performance claims. Actual results depend on infrastructure, data volume, network conditions, and concurrent usage.
 
-### Performance Validation
+### 6. Performance Validation
 
 Test representative user journeys, including:
 
@@ -1145,14 +1217,14 @@ Test representative user journeys, including:
 - Searching and filtering large lists.
 - Opening and editing collaborative documents.
 - Receiving realtime updates from another user.
+- Reconnecting after temporary network disconnection.
 - Uploading and downloading attachments.
 
 Use browser performance tools, backend timing logs, and automated browser tests where configured. Record before-and-after measurements for optimizations and avoid claiming improvements that have not been measured.
 
-
 ---
 
-## 🔄 CI/CD Pipeline
+## CI/CD Pipeline
 
 SyncSpace uses GitHub Actions to automate code validation and testing.
 
@@ -1189,7 +1261,7 @@ The initial pipeline focuses on continuous integration and automated quality che
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 Follow these steps to run the project locally.
 
@@ -1203,7 +1275,7 @@ Install the following:
 - Docker Desktop
 - Docker Compose
 
-### 1. Clone Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/syncspace.git
@@ -1239,6 +1311,7 @@ If Prisma is configured:
 
 ```bash
 npx prisma migrate dev
+
 npx prisma generate
 ```
 
@@ -1250,9 +1323,9 @@ Run the frontend, backend, realtime server, and worker using the configured deve
 npm run dev
 ```
 
-*The exact commands depend on the scripts configured in the root package.json.*
+The exact commands depend on the scripts configured in the root `package.json`.
 
-### 7. Access Application
+### 7. Access the Application
 
 ```text
 Frontend:        http://localhost:3000
@@ -1262,7 +1335,7 @@ Realtime Server: http://localhost:3002
 
 ---
 
-## 🔑 Environment Variables
+## Environment Variables
 
 Create a `.env` file using the following template.
 
@@ -1296,15 +1369,21 @@ EMAIL_FROM=SyncSpace <onboarding@resend.dev>
 SENTRY_DSN=
 ```
 
-**Security note:** Never commit actual credentials, API keys, database passwords, or JWT secrets to GitHub. Keep `.env` in `.gitignore` and provide only placeholder values in `.env.example`.
+**Security guidelines:**
+
+- Never commit actual credentials, API keys, database passwords, or JWT secrets to GitHub.
+- Keep `.env` in `.gitignore`.
+- Provide only placeholder values in `.env.example`.
+- Use strong randomly generated secrets for authentication.
+- Restrict production credentials to authorized services.
 
 ---
 
-## 🧪 Testing
+## Testing
 
 Testing is important for validating the correctness of collaborative operations and backend services.
 
-### Unit Tests
+### 1. Unit Tests
 
 Test individual components and business logic.
 
@@ -1312,16 +1391,17 @@ Test individual components and business logic.
 npm run test
 ```
 
-### Integration Tests
+### 2. Integration Tests
 
 Test interactions between:
+
 - API and PostgreSQL.
 - API and Redis.
 - Backend and MongoDB.
 - Realtime server and Yjs.
 - Worker and BullMQ.
 
-### End-to-End Tests
+### 3. End-to-End Tests
 
 Use Playwright to validate complete user workflows:
 
@@ -1341,7 +1421,7 @@ Use Playwright to validate complete user workflows:
 
 ---
 
-## 🛣️ Future Enhancements
+## Future Enhancements
 
 Potential improvements for future releases:
 
@@ -1355,7 +1435,7 @@ Potential improvements for future releases:
 - [ ] Document mentions and notifications.
 - [ ] Calendar integration.
 - [ ] Advanced analytics dashboard.
-- [ ] Real-time voice/video collaboration.
+- [ ] Real-time voice and video collaboration.
 - [ ] Advanced offline-first synchronization.
 - [ ] Document export to PDF and DOCX.
 - [ ] Advanced audit logs.
@@ -1364,7 +1444,7 @@ Potential improvements for future releases:
 
 ---
 
-## 📚 Learning Outcomes
+## Engineering Concepts
 
 This project provides practical exposure to several important software engineering concepts.
 
@@ -1376,7 +1456,7 @@ This project provides practical exposure to several important software engineeri
 - Event-driven architecture.
 - Fault tolerance.
 
-### Concurrency
+### Concurrency and Real-Time Systems
 
 - Concurrent document editing.
 - CRDT.
@@ -1417,7 +1497,7 @@ This project provides practical exposure to several important software engineeri
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, suggestions, and improvements are welcome.
 
@@ -1439,28 +1519,36 @@ git push origin feature/your-feature-name
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Rohit Kumar**
 
-B.Tech – Computer Science and Engineering
-
+B.Tech — Computer Science and Engineering  
 IIIT Nagpur
 
-GitHub: [GITHUB_PROFILE](https://github.com/rohi5431)
+**Areas of Interest:**
 
-LinkedIn: [LINKEDIN_PROFILE](https://www.linkedin.com/in/rohit-kumar-3707382a2/)
+- Backend Engineering
+- Distributed Systems
+- Real-Time Applications
+- System Design
+- Database Engineering
+
+**Connect with me:**
+
+- GitHub: [rohi5431](https://github.com/rohi5431)
+- LinkedIn: [Rohit Kumar](https://www.linkedin.com/in/rohit-kumar-3707382a2/)
 
 ---
 
 <p align="center">
-  <strong>SyncSpace – Bringing Software Teams Together.</strong>
+  <strong>SyncSpace — Bringing Software Teams Together.</strong>
   <br/>
   Built to explore real-time collaboration, distributed systems, and scalable backend engineering.
 </p>
